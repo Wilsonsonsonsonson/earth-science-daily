@@ -1014,5 +1014,14 @@
     "example_en": "Viscous flow within the solid inner core aligns iron crystals to produce a distinct seismic fabric.",
     "zh": "織構",
     "note": "源自拉丁語「fabrica」（工藝、結構），在地球科學中形容礦物晶體如布料經緯般定向排列的內部構造。"
+  },
+  {
+    "date": "2026-11-30",
+    "term": "Borehole",
+    "pos": "n.",
+    "definition_en": "A deep, narrow hole drilled into the ground for the purpose of scientific measurement, monitoring, or resource extraction.",
+    "example_en": "High-resolution temperature and seismic sensors were installed inside the deep borehole to monitor crustal deformation.",
+    "zh": "鑽孔",
+    "note": "指地質調查或觀測時深入地層的狹窄孔洞，是架設地下地震儀與地溫計的重要場址。"
   }
 ]

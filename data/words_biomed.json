@@ -1011,5 +1011,14 @@
     "example_en": "The novel multi-drug regimen significantly shortened the duration required to clear tuberculosis bacteria from sputum.",
     "zh": "治療方案／用藥處方",
     "note": "源自拉丁語「regimen」（指導、統治），在醫學臨床試驗中特指針對特定疾病所設計的藥物組合、劑量與投藥時程規劃。"
+  },
+  {
+    "date": "2026-11-30",
+    "term": "throughput",
+    "pos": "n.",
+    "definition_en": "The amount of work that can be accomplished by a system or process in a given period of time.",
+    "example_en": "The new 384-channel platform significantly increases the experimental throughput for drug discovery.",
+    "zh": "通量",
+    "note": "在生醫與基因體學中常與 high-throughput（高通量）並用，指單位時間內能處理的樣本數量。"
   }
 ]

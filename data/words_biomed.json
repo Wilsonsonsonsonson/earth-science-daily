@@ -1020,5 +1020,14 @@
     "example_en": "The new 384-channel platform significantly increases the experimental throughput for drug discovery.",
     "zh": "通量",
     "note": "在生醫與基因體學中常與 high-throughput（高通量）並用，指單位時間內能處理的樣本數量。"
+  },
+  {
+    "date": "2026-12-01",
+    "term": "divergence",
+    "pos": "n.",
+    "definition_en": "The process or fact of developing in different directions from a common starting point.",
+    "example_en": "The evolutionary divergence of nuclear pore complex components reveals lineage specificity.",
+    "zh": "分歧",
+    "note": "常與 evolution 連用（evolutionary divergence），用以描述物種或分子結構在演化過程中「分道揚鑣」的現象。"
   }
 ]

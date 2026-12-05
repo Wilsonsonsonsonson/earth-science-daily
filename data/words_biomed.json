@@ -1029,5 +1029,14 @@
     "example_en": "The evolutionary divergence of nuclear pore complex components reveals lineage specificity.",
     "zh": "分歧",
     "note": "常與 evolution 連用（evolutionary divergence），用以描述物種或分子結構在演化過程中「分道揚鑣」的現象。"
+  },
+  {
+    "date": "2026-12-05",
+    "term": "disaggregase",
+    "pos": "n.",
+    "definition_en": "An enzyme or molecular chaperone capable of solubilizing and disentangling toxic protein aggregates back into native or refoldable states.",
+    "example_en": "The mitochondrial AAA+ ATPase SKD3 functions as a critical disaggregase to rescue misfolded proteins in the intermembrane space.",
+    "zh": "去聚合酵素（解聚酵素）",
+    "note": "字首 dis- 代表「分離或解除」，aggregate 為「聚集物」，-ase 則是生物化學中「酵素」的專用字尾。它就像細胞內的解結專家，能把纏成死結的蛋白質硬生生拉開梳順。"
   }
 ]

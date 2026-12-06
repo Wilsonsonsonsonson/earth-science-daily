@@ -1038,5 +1038,14 @@
     "example_en": "The mitochondrial AAA+ ATPase SKD3 functions as a critical disaggregase to rescue misfolded proteins in the intermembrane space.",
     "zh": "去聚合酵素（解聚酵素）",
     "note": "字首 dis- 代表「分離或解除」，aggregate 為「聚集物」，-ase 則是生物化學中「酵素」的專用字尾。它就像細胞內的解結專家，能把纏成死結的蛋白質硬生生拉開梳順。"
+  },
+  {
+    "date": "2026-12-06",
+    "term": "intracellular",
+    "pos": "adj.",
+    "definition_en": "Located, occurring, or functioning inside a cell.",
+    "example_en": "SERCA2 deficiency causes an abnormal surge in intracellular calcium levels, disrupting metabolic equilibrium.",
+    "zh": "細胞內的",
+    "note": "由字首 intra-（在……內部）與 cellular（細胞的）組成，常與 extracellular（細胞外的）成對出現。"
   }
 ]

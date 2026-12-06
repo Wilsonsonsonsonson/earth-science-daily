@@ -1023,5 +1023,14 @@
     "example_en": "High-resolution temperature and seismic sensors were installed inside the deep borehole to monitor crustal deformation.",
     "zh": "鑽孔",
     "note": "指地質調查或觀測時深入地層的狹窄孔洞，是架設地下地震儀與地溫計的重要場址。"
+  },
+  {
+    "date": "2026-12-06",
+    "term": "gyre",
+    "pos": "n.",
+    "definition_en": "A large system of rotating ocean currents, mainly driven by global wind patterns and the Earth's rotation.",
+    "example_en": "The North Pacific Gyre traps vast amounts of marine debris due to its converging surface currents.",
+    "zh": "環流",
+    "note": "源自希臘文「gyros」（旋轉、圓圈），在海洋學中專指由風系與科氏力共同驅動的大尺度大洋旋轉水系。"
   }
 ]

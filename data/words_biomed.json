@@ -1047,5 +1047,14 @@
     "example_en": "SERCA2 deficiency causes an abnormal surge in intracellular calcium levels, disrupting metabolic equilibrium.",
     "zh": "細胞內的",
     "note": "由字首 intra-（在……內部）與 cellular（細胞的）組成，常與 extracellular（細胞外的）成對出現。"
+  },
+  {
+    "date": "2026-12-07",
+    "term": "translocation",
+    "pos": "n.",
+    "definition_en": "The movement of something from one place to another, such as a segment of a chromosome moving to a different position, or molecules moving across a cell membrane.",
+    "example_en": "The novel nanopore sensing architecture relies on the asynchronous co-translocation of biomolecular complexes.",
+    "zh": "易位／轉位",
+    "note": "在分子生物學中常見於染色體片段的位移（chromosomal translocation），或如今日文章中所述的分子穿過奈米孔的過程。"
   }
 ]

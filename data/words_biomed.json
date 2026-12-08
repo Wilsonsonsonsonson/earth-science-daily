@@ -1056,5 +1056,14 @@
     "example_en": "The novel nanopore sensing architecture relies on the asynchronous co-translocation of biomolecular complexes.",
     "zh": "易位／轉位",
     "note": "在分子生物學中常見於染色體片段的位移（chromosomal translocation），或如今日文章中所述的分子穿過奈米孔的過程。"
+  },
+  {
+    "date": "2026-12-08",
+    "term": "excretory",
+    "pos": "adj.",
+    "definition_en": "Relating to the excretion of waste products or specialized secretions from an organism's body.",
+    "example_en": "The parasitic nematode releases excretory and secretory products that modulate the host's immune response.",
+    "zh": "排泄的",
+    "note": "常與 secretory（分泌的）連用，在寄生蟲學與細胞生物學論文中非常常見。"
   }
 ]

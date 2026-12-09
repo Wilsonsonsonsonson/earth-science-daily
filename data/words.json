@@ -1032,5 +1032,14 @@
     "example_en": "The North Pacific Gyre traps vast amounts of marine debris due to its converging surface currents.",
     "zh": "環流",
     "note": "源自希臘文「gyros」（旋轉、圓圈），在海洋學中專指由風系與科氏力共同驅動的大尺度大洋旋轉水系。"
+  },
+  {
+    "date": "2026-12-09",
+    "term": "tropopause",
+    "pos": "n.",
+    "definition_en": "The atmospheric boundary that separates the lower troposphere from the stratosphere above.",
+    "example_en": "Intense convective storms can penetrate the tropopause, transporting moisture and aerosols into the lower stratosphere.",
+    "zh": "對流層頂",
+    "note": "源自希臘文 tropos（轉變、對流）與 pause（停止），指氣溫隨高度遞減的現象在此「停止」的交界面。"
   }
 ]

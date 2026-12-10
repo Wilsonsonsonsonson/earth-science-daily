@@ -1065,5 +1065,14 @@
     "example_en": "The parasitic nematode releases excretory and secretory products that modulate the host's immune response.",
     "zh": "排泄的",
     "note": "常與 secretory（分泌的）連用，在寄生蟲學與細胞生物學論文中非常常見。"
+  },
+  {
+    "date": "2026-12-10",
+    "term": "interception",
+    "pos": "n.",
+    "definition_en": "The act of stopping, catching, or interrupting something before it reaches its destination.",
+    "example_en": "The clinical trial investigates whether canakinumab can achieve successful interception of lung cancer progression at the precancerous stage.",
+    "zh": "攔截",
+    "note": "在現代精準醫學中常指 cancer interception（癌症攔截），強調在疾病惡化前提前介入，比傳統的被動治療更具前瞻性。"
   }
 ]

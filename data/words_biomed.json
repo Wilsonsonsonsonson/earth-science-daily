@@ -1074,5 +1074,14 @@
     "example_en": "The clinical trial investigates whether canakinumab can achieve successful interception of lung cancer progression at the precancerous stage.",
     "zh": "攔截",
     "note": "在現代精準醫學中常指 cancer interception（癌症攔截），強調在疾病惡化前提前介入，比傳統的被動治療更具前瞻性。"
+  },
+  {
+    "date": "2026-12-11",
+    "term": "phenocopy",
+    "pos": "n.",
+    "definition_en": "An individual whose phenotype is modified by environmental conditions to resemble that of a different phenotype caused by a mutation.",
+    "example_en": "The environmental toxin induced developmental abnormalities that served as a phenocopy of the inherited genetic disorder.",
+    "zh": "表型複製",
+    "note": "由環境因素引起、但表現得與特定基因突變相同的表型，可用「基因型的複製品被環境冒充」來記憶。"
   }
 ]

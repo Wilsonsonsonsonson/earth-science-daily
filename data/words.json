@@ -1041,5 +1041,14 @@
     "example_en": "Intense convective storms can penetrate the tropopause, transporting moisture and aerosols into the lower stratosphere.",
     "zh": "對流層頂",
     "note": "源自希臘文 tropos（轉變、對流）與 pause（停止），指氣溫隨高度遞減的現象在此「停止」的交界面。"
+  },
+  {
+    "date": "2026-12-12",
+    "term": "remanence",
+    "pos": "n.",
+    "definition_en": "The residual magnetic field remaining in a ferromagnetic or ferrimagnetic material after the external magnetizing field is removed.",
+    "example_en": "By measuring the remanence in pristine dust particles returned from asteroid Bennu, scientists can reconstruct the ambient magnetic field of the early solar nebula.",
+    "zh": "殘餘磁化",
+    "note": "詞源來自拉丁語 remanere（留下、殘留）。岩石冷卻通過居禮溫度時記錄的「熱殘餘磁化（TRM）」是古地磁學還原板塊運動與古磁場的核心基礎。"
   }
 ]

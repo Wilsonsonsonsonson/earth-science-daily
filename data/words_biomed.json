@@ -1083,5 +1083,14 @@
     "example_en": "The environmental toxin induced developmental abnormalities that served as a phenocopy of the inherited genetic disorder.",
     "zh": "表型複製",
     "note": "由環境因素引起、但表現得與特定基因突變相同的表型，可用「基因型的複製品被環境冒充」來記憶。"
+  },
+  {
+    "date": "2026-12-12",
+    "term": "manifold",
+    "pos": "n.",
+    "definition_en": "A continuous geometric structure of lower dimension embedded within a higher-dimensional space, frequently used in systems neuroscience to model coordinated neural population dynamics.",
+    "example_en": "The visual cortex dynamically reorganizes its neural manifold to separate target representations from background noise during visual search tasks.",
+    "zh": "流形",
+    "note": "源自數學拓撲學，在現代系統神經科學中，常用來指涉成千上萬個神經元共同活動時，受限於特定生物物理與突觸連接規律所形成的低維幾何軌跡。"
   }
 ]

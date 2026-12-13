@@ -1050,5 +1050,14 @@
     "example_en": "By measuring the remanence in pristine dust particles returned from asteroid Bennu, scientists can reconstruct the ambient magnetic field of the early solar nebula.",
     "zh": "殘餘磁化",
     "note": "詞源來自拉丁語 remanere（留下、殘留）。岩石冷卻通過居禮溫度時記錄的「熱殘餘磁化（TRM）」是古地磁學還原板塊運動與古磁場的核心基礎。"
+  },
+  {
+    "date": "2026-12-13",
+    "term": "orogeny",
+    "pos": "n.",
+    "definition_en": "The geological process of mountain building, especially through the deformation and folding of the Earth's crust caused by plate collisions.",
+    "example_en": "The collision between the Indian and Eurasian plates initiated the Himalayan orogeny approximately 50 million years ago.",
+    "zh": "造山運動",
+    "note": "源自希臘文 oros（山脈）與 genesis（起源、誕生），字面意思即為「山脈的誕生」。"
   }
 ]

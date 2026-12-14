@@ -1059,5 +1059,14 @@
     "example_en": "The collision between the Indian and Eurasian plates initiated the Himalayan orogeny approximately 50 million years ago.",
     "zh": "造山運動",
     "note": "源自希臘文 oros（山脈）與 genesis（起源、誕生），字面意思即為「山脈的誕生」。"
+  },
+  {
+    "date": "2026-12-14",
+    "term": "fumarole",
+    "pos": "n.",
+    "definition_en": "A vent or opening on the Earth's surface, typically near a volcano, through which steam and volcanic gases escape.",
+    "example_en": "Geochemists collected gas samples from the active fumarole to monitor changes in magmatic activity beneath the volcano.",
+    "zh": "噴氣孔",
+    "note": "源自義大利文 fumarola（源自拉丁文 fumus，意為「煙」），指火山地熱區持續排放蒸氣與含硫氣體的天然排氣孔。"
   }
 ]

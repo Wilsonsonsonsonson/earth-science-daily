@@ -1068,5 +1068,14 @@
     "example_en": "Geochemists collected gas samples from the active fumarole to monitor changes in magmatic activity beneath the volcano.",
     "zh": "噴氣孔",
     "note": "源自義大利文 fumarola（源自拉丁文 fumus，意為「煙」），指火山地熱區持續排放蒸氣與含硫氣體的天然排氣孔。"
+  },
+  {
+    "date": "2026-12-16",
+    "term": "ophiolite",
+    "pos": "n.",
+    "definition_en": "A piece of ancient oceanic crust and upper mantle that has been pushed up onto land during tectonic plate collisions.",
+    "example_en": "The study of the Troodos ophiolite provides crucial insights into the magmatic and structural processes of the deep ocean floor.",
+    "zh": "蛇綠岩",
+    "note": "源自希臘文 ophios（蛇）與 lithos（石頭），因岩石常含蛇紋石而呈現斑駁的深綠色蛇皮紋理而得名。"
   }
 ]

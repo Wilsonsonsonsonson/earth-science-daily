@@ -1092,5 +1092,14 @@
     "example_en": "The visual cortex dynamically reorganizes its neural manifold to separate target representations from background noise during visual search tasks.",
     "zh": "流形",
     "note": "源自數學拓撲學，在現代系統神經科學中，常用來指涉成千上萬個神經元共同活動時，受限於特定生物物理與突觸連接規律所形成的低維幾何軌跡。"
+  },
+  {
+    "date": "2026-12-16",
+    "term": "epitope",
+    "pos": "n.",
+    "definition_en": "The specific part of an antigen that is recognized and bound by an antibody or immune cell receptor.",
+    "example_en": "Structural analysis revealed a broadly neutralizing antibody that targets a highly conserved epitope on the viral glycoprotein.",
+    "zh": "抗原決定位",
+    "note": "由希臘文字首 epi-（在…之上）與 topos（位置）組合而成，指抗原表面供免疫系統專一識別的關鍵標記點。"
   }
 ]

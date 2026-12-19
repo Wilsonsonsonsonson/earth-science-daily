@@ -1077,5 +1077,14 @@
     "example_en": "The study of the Troodos ophiolite provides crucial insights into the magmatic and structural processes of the deep ocean floor.",
     "zh": "蛇綠岩",
     "note": "源自希臘文 ophios（蛇）與 lithos（石頭），因岩石常含蛇紋石而呈現斑駁的深綠色蛇皮紋理而得名。"
+  },
+  {
+    "date": "2026-12-19",
+    "term": "focal mechanism",
+    "pos": "n.",
+    "definition_en": "A description of the fault orientation and the slip direction that occurred during an earthquake.",
+    "example_en": "The focal mechanism of the mainshock indicated strike-slip faulting with a minor normal component.",
+    "zh": "震源機制",
+    "note": "論文中常以黑白相間的「沙灘球」（beach ball）圖案呈現，用來直觀展示斷層的走向、傾角與滑動方向。"
   }
 ]

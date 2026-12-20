@@ -1109,5 +1109,14 @@
     "definition_en": "The co-occurrence of two or more chronic medical conditions within a single individual.",
     "zh": "多重共病",
     "note": "源自 multi-（多種）與 morbidity（罹病率、罹患疾病），是高齡化社會與當代預防醫學最核心的研究主題之一。"
+  },
+  {
+    "date": "2026-12-20",
+    "term": "resection",
+    "pos": "n.",
+    "definition_en": "The enzymatic degradation of one strand of double-stranded DNA to expose single-stranded overhangs, an essential commitment step for homologous recombination.",
+    "example_en": "Extensive DNA resection must occur before the homologous recombination machinery can search for matching sequences on the sister chromatid.",
+    "zh": "末端切除（或 DNA 切除）",
+    "note": "在臨床醫學中 resection 意為外科「切除術」；而在分子遺傳學中，它專指核酸酶將 DNA 雙股斷裂處的一股削去、暴露出單股以利重組的關鍵步驟。"
   }
 ]

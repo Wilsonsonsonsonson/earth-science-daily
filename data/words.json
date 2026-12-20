@@ -1086,5 +1086,14 @@
     "example_en": "The focal mechanism of the mainshock indicated strike-slip faulting with a minor normal component.",
     "zh": "震源機制",
     "note": "論文中常以黑白相間的「沙灘球」（beach ball）圖案呈現，用來直觀展示斷層的走向、傾角與滑動方向。"
+  },
+  {
+    "date": "2026-12-20",
+    "term": "horst",
+    "pos": "n.",
+    "definition_en": "A raised block of the Earth's crust that is bounded by normal faults on both sides.",
+    "example_en": "Regional crustal extension formed a series of alternating horst and graben structures across the rift basin.",
+    "zh": "地壘",
+    "note": "源自德文「Horst」（意為鷹巢或高地），用來指稱受兩側正斷層相對下陷而凸出留存的抬升岩塊。"
   }
 ]

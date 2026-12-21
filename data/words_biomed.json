@@ -1118,5 +1118,14 @@
     "example_en": "Extensive DNA resection must occur before the homologous recombination machinery can search for matching sequences on the sister chromatid.",
     "zh": "末端切除（或 DNA 切除）",
     "note": "在臨床醫學中 resection 意為外科「切除術」；而在分子遺傳學中，它專指核酸酶將 DNA 雙股斷裂處的一股削去、暴露出單股以利重組的關鍵步驟。"
+  },
+  {
+    "date": "2026-12-21",
+    "term": "polarizability",
+    "pos": "n.",
+    "definition_en": "The ease with which the electron cloud of a molecule or ion can be distorted by an external electric field.",
+    "example_en": "The degree of chaperone inhibition by multivalent metals largely depends on their ionic polarizability.",
+    "zh": "極化度",
+    "note": "指分子或離子的電子雲受到外加電場影響而發生變形難易度的物理性質，常影響離子與蛋白質的結合能力。"
   }
 ]

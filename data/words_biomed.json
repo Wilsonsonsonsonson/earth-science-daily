@@ -1127,5 +1127,14 @@
     "example_en": "The degree of chaperone inhibition by multivalent metals largely depends on their ionic polarizability.",
     "zh": "極化度",
     "note": "指分子或離子的電子雲受到外加電場影響而發生變形難易度的物理性質，常影響離子與蛋白質的結合能力。"
+  },
+  {
+    "date": "2026-12-22",
+    "term": "apoptosis",
+    "pos": "n.",
+    "definition_en": "A programmed process of cellular self-destruction that occurs in multicellular organisms.",
+    "example_en": "Flow cytometry was used to quantify the rate of apoptosis in tumor cells treated with the novel drug.",
+    "zh": "細胞凋亡",
+    "note": "源自希臘語，意指樹葉落下，用來形容細胞有序且受控的死亡過程。"
   }
 ]

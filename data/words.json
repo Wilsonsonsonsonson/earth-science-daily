@@ -1095,5 +1095,14 @@
     "example_en": "Regional crustal extension formed a series of alternating horst and graben structures across the rift basin.",
     "zh": "地壘",
     "note": "源自德文「Horst」（意為鷹巢或高地），用來指稱受兩側正斷層相對下陷而凸出留存的抬升岩塊。"
+  },
+  {
+    "date": "2026-12-22",
+    "term": "tortuosity",
+    "pos": "n.",
+    "definition_en": "A geometric or physical property that describes the curvature and crookedness of flow paths through a porous medium, often defined as the ratio of actual path length to straight-line distance.",
+    "example_en": "The effective permeability of the fractured sandstone decreased substantially as the geometrical tortuosity of the pore network increased.",
+    "zh": "迂迴度（或彎曲度）",
+    "note": "源自拉丁文 tortuosus（扭曲、曲折），在多孔介質地下水文、岩石孔隙傳導與地球化學擴散模型中是不可或缺的無因次參數。"
   }
 ]

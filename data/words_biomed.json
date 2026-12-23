@@ -1136,5 +1136,14 @@
     "example_en": "Flow cytometry was used to quantify the rate of apoptosis in tumor cells treated with the novel drug.",
     "zh": "細胞凋亡",
     "note": "源自希臘語，意指樹葉落下，用來形容細胞有序且受控的死亡過程。"
+  },
+  {
+    "date": "2026-12-23",
+    "term": "phagocytosis",
+    "pos": "n.",
+    "definition_en": "The cellular process in which a cell engulfs large particles or whole cells, such as bacteria or cellular debris.",
+    "example_en": "Macrophage-mediated phagocytosis plays a crucial role in clearing apoptotic cells and invading pathogens during an immune response.",
+    "zh": "吞噬作用",
+    "note": "由希臘語 phagein（吃）與 kytos（細胞）組成，指細胞「吃掉」外來異物的防禦機制。"
   }
 ]

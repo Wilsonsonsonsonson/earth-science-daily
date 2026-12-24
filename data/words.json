@@ -1104,5 +1104,14 @@
     "example_en": "The effective permeability of the fractured sandstone decreased substantially as the geometrical tortuosity of the pore network increased.",
     "zh": "迂迴度（或彎曲度）",
     "note": "源自拉丁文 tortuosus（扭曲、曲折），在多孔介質地下水文、岩石孔隙傳導與地球化學擴散模型中是不可或缺的無因次參數。"
+  },
+  {
+    "date": "2026-12-24",
+    "term": "subsidence",
+    "pos": "n.",
+    "definition_en": "The gradual caving in or sinking of Earth's surface, driven by tectonic processes, sediment loading, or subsurface fluid extraction.",
+    "example_en": "InSAR time-series analysis revealed rapid land subsidence in the coastal basin caused by excessive groundwater pumping.",
+    "zh": "地盤沉陷（地層下陷）",
+    "note": "源自拉丁文 subsidere，由 sub-（在下方）與 sedere（坐落、沉降）組成，在構造地質學中亦常用於形容盆地的下沉過程（tectonic subsidence）。"
   }
 ]

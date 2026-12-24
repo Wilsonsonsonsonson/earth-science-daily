@@ -1145,5 +1145,14 @@
     "example_en": "Macrophage-mediated phagocytosis plays a crucial role in clearing apoptotic cells and invading pathogens during an immune response.",
     "zh": "吞噬作用",
     "note": "由希臘語 phagein（吃）與 kytos（細胞）組成，指細胞「吃掉」外來異物的防禦機制。"
+  },
+  {
+    "date": "2026-12-24",
+    "term": "catalysis",
+    "pos": "n.",
+    "definition_en": "The acceleration of a chemical reaction by a substance called a catalyst, which is not consumed in the reaction.",
+    "example_en": "Understanding the precise mechanism of enzyme catalysis is crucial for developing novel therapeutics.",
+    "zh": "催化作用",
+    "note": "指酵素或觸媒加速化學反應但自身不受消耗的過程，是分子生物學與藥物設計的核心概念。"
   }
 ]

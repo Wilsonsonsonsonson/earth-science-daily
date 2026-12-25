@@ -1154,5 +1154,14 @@
     "example_en": "Understanding the precise mechanism of enzyme catalysis is crucial for developing novel therapeutics.",
     "zh": "催化作用",
     "note": "指酵素或觸媒加速化學反應但自身不受消耗的過程，是分子生物學與藥物設計的核心概念。"
+  },
+  {
+    "date": "2026-12-25",
+    "term": "ferroptosis",
+    "pos": "n.",
+    "definition_en": "A form of regulated cell death characterized by iron-dependent accumulation of toxic lipid peroxides.",
+    "example_en": "Nutrient deprivation in the tumor microenvironment renders CD8+ T cells susceptible to ferroptosis by disabling their antioxidant defenses.",
+    "zh": "鐵死亡",
+    "note": "由希臘文 ferrum（鐵）與 ptosis（墜落、死亡）組合而成，指細胞膜上脂質受鐵催化過氧化而破裂的特定細胞壞死形式。"
   }
 ]

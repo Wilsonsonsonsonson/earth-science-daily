@@ -1113,5 +1113,14 @@
     "example_en": "InSAR time-series analysis revealed rapid land subsidence in the coastal basin caused by excessive groundwater pumping.",
     "zh": "地盤沉陷（地層下陷）",
     "note": "源自拉丁文 subsidere，由 sub-（在下方）與 sedere（坐落、沉降）組成，在構造地質學中亦常用於形容盆地的下沉過程（tectonic subsidence）。"
+  },
+  {
+    "date": "2026-12-25",
+    "term": "stress drop",
+    "pos": "n.",
+    "definition_en": "The difference between the shear stress on a fault before and after an earthquake rupture.",
+    "example_en": "Estimating the spatial variation of stress drop across the fault zone provides crucial insights into earthquake rupture dynamics.",
+    "zh": "應力降",
+    "note": "指斷層破裂前累積的應力與破裂釋放後殘餘應力之間的差值，是地震學中評估破裂劇烈程度與高頻地震波輻射的重要物理量。"
   }
 ]

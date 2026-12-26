@@ -1163,5 +1163,14 @@
     "example_en": "Nutrient deprivation in the tumor microenvironment renders CD8+ T cells susceptible to ferroptosis by disabling their antioxidant defenses.",
     "zh": "鐵死亡",
     "note": "由希臘文 ferrum（鐵）與 ptosis（墜落、死亡）組合而成，指細胞膜上脂質受鐵催化過氧化而破裂的特定細胞壞死形式。"
+  },
+  {
+    "date": "2026-12-26",
+    "term": "tropism",
+    "pos": "n.",
+    "definition_en": "The ability or tendency of a virus, cell, or pathogen to selectively target and grow in a specific tissue, organ, or host species.",
+    "example_en": "Researchers engineered the viral capsid to alter its tropism, ensuring the therapeutic gene was delivered specifically to hepatocytes.",
+    "zh": "嗜性（或向性、趨向性）",
+    "note": "源自希臘文 tropos（轉向、方向），在病毒學與腫瘤學中極為常見，例如「組織嗜性」（tissue tropism）即指病原體專一感染特定組織的傾向。"
   }
 ]

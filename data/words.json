@@ -1122,5 +1122,14 @@
     "example_en": "Estimating the spatial variation of stress drop across the fault zone provides crucial insights into earthquake rupture dynamics.",
     "zh": "應力降",
     "note": "指斷層破裂前累積的應力與破裂釋放後殘餘應力之間的差值，是地震學中評估破裂劇烈程度與高頻地震波輻射的重要物理量。"
+  },
+  {
+    "date": "2026-12-26",
+    "term": "benioff zone",
+    "pos": "n.",
+    "definition_en": "A dipping planar zone of earthquakes that is produced by the interaction of a downgoing oceanic crustal plate with a overriding continental plate.",
+    "example_en": "The distribution of deep-focus earthquakes clearly outlines the Benioff zone beneath the island arc.",
+    "zh": "貝尼奧夫帶",
+    "note": "以地震學家 Hugo Benioff 命名，是用來描繪隱沒帶中板塊向下俯衝路徑的地震活動帶。"
   }
 ]

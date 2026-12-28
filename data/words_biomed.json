@@ -1172,5 +1172,14 @@
     "example_en": "Researchers engineered the viral capsid to alter its tropism, ensuring the therapeutic gene was delivered specifically to hepatocytes.",
     "zh": "嗜性（或向性、趨向性）",
     "note": "源自希臘文 tropos（轉向、方向），在病毒學與腫瘤學中極為常見，例如「組織嗜性」（tissue tropism）即指病原體專一感染特定組織的傾向。"
+  },
+  {
+    "date": "2026-12-28",
+    "term": "homeorhesis",
+    "pos": "n.",
+    "definition_en": "The tendency of a developmental or biological system to maintain a particular trajectory or pathway despite perturbations.",
+    "example_en": "Waddington used homeorhesis to describe how embryonic development returns to its normal developmental path after a disturbance.",
+    "zh": "恆定軌跡",
+    "note": "源自希臘語 homos（相同）與 rheusis（流動），強調系統在動態發育或演化過程中維持既定軌跡的能力，有別於強調靜態平衡的 homeostasis。"
   }
 ]

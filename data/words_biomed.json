@@ -1181,5 +1181,14 @@
     "example_en": "Waddington used homeorhesis to describe how embryonic development returns to its normal developmental path after a disturbance.",
     "zh": "恆定軌跡",
     "note": "源自希臘語 homos（相同）與 rheusis（流動），強調系統在動態發育或演化過程中維持既定軌跡的能力，有別於強調靜態平衡的 homeostasis。"
+  },
+  {
+    "date": "2026-12-29",
+    "term": "thermostability",
+    "pos": "n.",
+    "definition_en": "The ability of a protein, enzyme, or other biological molecule to resist structural changes and retain its function at high temperatures.",
+    "example_en": "Protein engineering significantly improved the thermostability of the DNA polymerase used in PCR assays.",
+    "zh": "熱穩定性",
+    "note": "由 thermo-（熱）與 stability（穩定性）組合而成，在分子生物學與酶工程研究中是評估蛋白質耐熱極限的關鍵指標。"
   }
 ]

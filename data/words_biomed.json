@@ -1199,5 +1199,14 @@
     "example_en": "Bacteria regulate their membrane lipid saturation to achieve homeoviscous adaptation under fluctuating thermal conditions.",
     "zh": "同質黏性",
     "note": "由 homo-（相同）與 viscous（黏滯的）組成，指生物透過調整脂質結構，維持細胞膜流動性恆定的機制。"
+  },
+  {
+    "date": "2026-12-31",
+    "term": "licensing",
+    "pos": "n.",
+    "definition_en": "The process of giving official permission or authorization for a specific molecular process or cellular event to proceed.",
+    "example_en": "The 5'-end licensing axis enables transcription elongation across long introns.",
+    "zh": "授權、許可機制",
+    "note": "在分子生物學中，licensing 常見於 DNA 複製或轉錄調控，指細胞透過特定蛋白質的結合來「核准」某個步驟得以啟動，像是一道安全卡榫。"
   }
 ]

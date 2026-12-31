@@ -1131,5 +1131,14 @@
     "example_en": "The distribution of deep-focus earthquakes clearly outlines the Benioff zone beneath the island arc.",
     "zh": "貝尼奧夫帶",
     "note": "以地震學家 Hugo Benioff 命名，是用來描繪隱沒帶中板塊向下俯衝路徑的地震活動帶。"
+  },
+  {
+    "date": "2026-12-31",
+    "term": "pseudotachylyte",
+    "pos": "n.",
+    "definition_en": "A glass-like rock formed when frictional heat melts rock along a fault during a fast earthquake slip.",
+    "example_en": "The discovery of pseudotachylyte along the exhumed fault core provides direct geological evidence of ancient coseismic slip.",
+    "zh": "假玄武玻璃",
+    "note": "由希臘文 pseudo（假）與 tachylyte（玄武玻璃）組成，是斷層快速摩擦生熱熔融後冷卻形成的產物，常被地質學家稱為「地震化石」。"
   }
 ]

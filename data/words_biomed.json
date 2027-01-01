@@ -1208,5 +1208,14 @@
     "example_en": "The 5'-end licensing axis enables transcription elongation across long introns.",
     "zh": "授權、許可機制",
     "note": "在分子生物學中，licensing 常見於 DNA 複製或轉錄調控，指細胞透過特定蛋白質的結合來「核准」某個步驟得以啟動，像是一道安全卡榫。"
+  },
+  {
+    "date": "2027-01-01",
+    "term": "senolytics",
+    "pos": "n.",
+    "definition_en": "A class of drugs designed to selectively induce death in senescent cells and improve healthspan.",
+    "example_en": "Recent clinical trials investigated the efficacy of senolytics in clearing senescent cells to alleviate age-related tissue dysfunction.",
+    "zh": "清除衰老細胞藥物",
+    "note": "由 seno-（衰老）與 -lytic（溶解、破壞）結合而成，指專門「溶解」並清除老化細胞的療法。"
   }
 ]

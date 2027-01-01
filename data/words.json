@@ -1140,5 +1140,13 @@
     "example_en": "The discovery of pseudotachylyte along the exhumed fault core provides direct geological evidence of ancient coseismic slip.",
     "zh": "假玄武玻璃",
     "note": "由希臘文 pseudo（假）與 tachylyte（玄武玻璃）組成，是斷層快速摩擦生熱熔融後冷卻形成的產物，常被地質學家稱為「地震化石」。"
+  },
+  {
+    "date": "2027-01-01",
+    "term": "segregation",
+    "pos": "n.",
+    "definition_en": "The mechanical separation and sorting of particles of different sizes, shapes, or densities within a moving granular mixture.",
+    "zh": "顆粒偏析",
+    "note": "源自拉丁文 segregare（分開群體）。在顆粒物理與沉積學中，常指晃動或流動時細顆粒往下漏、粗顆粒浮往表層的大小粒徑分層現象。"
   }
 ]

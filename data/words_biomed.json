@@ -1217,5 +1217,14 @@
     "example_en": "Recent clinical trials investigated the efficacy of senolytics in clearing senescent cells to alleviate age-related tissue dysfunction.",
     "zh": "清除衰老細胞藥物",
     "note": "由 seno-（衰老）與 -lytic（溶解、破壞）結合而成，指專門「溶解」並清除老化細胞的療法。"
+  },
+  {
+    "date": "2027-01-02",
+    "term": "allodynia",
+    "pos": "n.",
+    "definition_en": "A condition in which a person feels pain from a stimulus that does not normally cause pain, such as a light touch or mild warmth.",
+    "example_en": "Patients with diabetic neuropathy frequently report mechanical allodynia, where even the light contact of clothing causes severe discomfort.",
+    "zh": "異感痛",
+    "note": "源自希臘文「allo-」（相異的、異常的）與「-odynia」（疼痛），指原本無害的刺激卻異常轉化為痛覺信號。"
   }
 ]

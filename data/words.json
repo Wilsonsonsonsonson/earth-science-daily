@@ -1148,5 +1148,14 @@
     "definition_en": "The mechanical separation and sorting of particles of different sizes, shapes, or densities within a moving granular mixture.",
     "zh": "顆粒偏析",
     "note": "源自拉丁文 segregare（分開群體）。在顆粒物理與沉積學中，常指晃動或流動時細顆粒往下漏、粗顆粒浮往表層的大小粒徑分層現象。"
+  },
+  {
+    "date": "2027-01-02",
+    "term": "miscibility",
+    "pos": "n.",
+    "definition_en": "The property of two or more substances to mix together in all proportions, forming a homogeneous single phase.",
+    "example_en": "The high miscibility of helium in silicate melts at core-mantle boundary pressures changes our understanding of exoplanetary interior structures.",
+    "zh": "互溶性、互溶度",
+    "note": "源自拉丁文 miscere（混合），在地球與行星化學中常指極端高溫高壓下，原本互不相溶的揮發性氣體與矽酸鹽熔體融合成單一均勻相態的物理性質。"
   }
 ]
